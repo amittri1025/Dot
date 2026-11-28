@@ -1,4 +1,11 @@
+
+<p align="center">
+  <img src="./Images/Dot_Icon.png" alt="Description" width="100" />
+</p>
+
 # Dot – Advanced Media Compression Utility
+
+
 
 Dot is a modern Android app that compresses **photos and videos** with quality comparable to WhatsApp, supports **batch selection**, and lets the user choose a **percentage / preset**.
 
@@ -17,6 +24,15 @@ Built entirely with **open-source libraries**.
 - Saves results into the device Gallery (`Pictures/MediaCompressor` or `Movies/MediaCompressor`)
 - Shows original size → compressed size and % saved
 - Share the compressed files
+
+
+<p align="center">
+  <img src="./Images/screen13.jpeg" alt="Description" width="200" />
+  <img src="./Images/screen12.jpeg" alt="Description" width="200" />
+  <img src="./Images/screen1.jpeg" alt="Description" width="200" />
+</p>
+
+
 
 ---
 
